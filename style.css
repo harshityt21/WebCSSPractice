@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    width: 100%;
+    background-color: #d5ff40;
+}
+
+nav {
+    padding: 60px 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .part2 {
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+nav h2 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+nav a {
+    font-size: 24px;
+    font-weight: 300;
+    color: black;
+    text-decoration: none;
+}
+
+section {
+    padding: 60px 100px 0px 100px;
+    margin-bottom: 0px;
+}
+
+section .hero-text1 {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.hero-text1 h1{
+    font-size: 220px;
+    text-transform: uppercase;
+    line-height: 180px;
+    font-weight: 800;
+}
+
+.hero-text1 .video {
+    height: 110px;
+    width: 400px;
+    background-color: black;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/025/480/166/small_2x/abstract-black-gold-wave-background-ai-generated-free-photo.jpg);
+    border-radius: 60px;
+    padding: 5px;
+}
+
+.video .play {
+    height: 100%;
+    width: 100px;
+    background-color: black;
+    border-radius: 100px;
+    border: 3px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.play i {
+    font-size: 50px;
+    color: #d5ff40;
+
+}
+
+section .hero-text2 {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+    gap: 200px;
+}
+
+.hero-text2 h1 {
+    align-items: flex-start;
+    font-size: 220px;
+    line-height: 180px;
+    font-weight: 800;
+}
+
+.hero-text2 p {
+    font-size: 21px;
+    line-height: 40px;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.hero-text3 {
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text3 .cap1 {
+    padding: 7px 25px;
+    border: 2px solid #444;
+    color: #444;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.hero-text3 .cap1 p {
+    font-size: 22px;
+}
+
+.hero-text3 .cap1 i {
+    font-size: 25px;
+}
+
+.hero-text3 .line {
+    position: relative;
+    align-content: center;
+    border-bottom: 1px solid #444; /* Creates a 1px black line at the bottom */
+    width: 52%; /* Or specify a fixed width */
+    height: 0; /* Important for a pure line */
+    border-right-style: ;
+}
+
+.hero-text3 .line::before,
+.hero-text3 .line::after {
+  content: ""; /* Required for pseudo-elements */
+  position: absolute; /* Position relative to the parent line */
+  width: 8px; /* Diameter of the circle */
+  height: 8px; /* Diameter of the circle */
+  background-color: #444; /* Color of the circles */
+  border-radius: 100%; /* Makes the element a perfect circle */
+  top: 50%; /* Vertically center the circles */
+  transform: translateY(-50%);
+}
+
+.hero-text3 .line::before {
+  left: -5px; /* Position the left circle, half its width outside the line */
+}
+
+.hero-text3 .line::after {
+  right: -5px; /* Position the right circle, half its width outside the line */
+}
+
+
+section .image {
+    height: 800px;
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    position: relative;
+    width: 100%;
+    background-color: red;
+    background-image: url(https://das-grune.barvian.me/_app/immutable/assets/ballerina.302bf24f.avif);
+    background-size: cover;
+    background-position: center;
+    margin-top: 100px;
+    margin-bottom: 0px;
+}
+
+.image .arrow {
+    height: 240px;
+    width: 240px;
+    border: 8px solid rgb(44, 44, 44);
+    border-radius: 100%;
+    background-color: black;
+    position: absolute;
+    right: 6%;
+    top: -8%;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.arrow i {
+    font-size: 10em;
+    color: #d5ff40;
+}
+
+.banner {
+    height: 150px;
+    width: 100%;
+    background-color: black;
+    color: #d5ff40;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner p {
+    font-weight: 800;
+    font-size: 100px;
+    
+}
